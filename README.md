@@ -37,18 +37,24 @@ conditional settings:
   conditional settings only apply if conditionality is enabled for the subroutine
   - "Use Every"
     automatically enabling asynchronous execution for the subroutine, this conditional setting makes it run every [amount] of the [type] count
+    
     [type] can be either loop count or definite count
+    
     [amount] can be any number
   - "Cooldown"
     after the subroutine runs, the subroutine will go on cooldown and not run (and will be skipped on its turn) for [amount] turns
     this is very useful when paired with asynchronous execution
+    
     [amount] can be any number
   - "Random"
     the subroutine will get a [amount] in 100 chance to run on its turn
+    
     [amount] can be an integer or a floating point number
   - "Else"
     the subroutine will only run if [subroutine] has not run, could not run, or failed on the current loop of the event order
+    
     `if subroutine has ran then run subroutine` (pseudocode)
+    
     [subroutine] can be any subroutine from the event order except for itself
 
 note: subroutines do NOT have a subroutine node, nested subroutines arent possible for now

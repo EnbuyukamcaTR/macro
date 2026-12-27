@@ -53,7 +53,7 @@ conditional settings:
   - "Else"
     the subroutine will only run if [subroutine] has not run, could not run, or failed on the current loop of the event order
     
-    `if subroutine has ran then run subroutine` (pseudocode)
+    `if subroutine has not ran then run subroutine` (pseudocode)
     
     [subroutine] can be any subroutine from the event order except for itself
 

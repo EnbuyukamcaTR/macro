@@ -1,2 +1,58 @@
-# macro
-a simple, easy to use, and versatile macro tool
+# How to use:
+download `executer.exe`, and run it, requires internet connection
+
+updates will happen automatically
+
+the source code is encoded, the project could go open source someday
+
+# Info
+("[]" are placeholders)
+
+the event order will run top to bottom, repeating infinitely, with subroutines acting as either alt event orders or conditional nodes
+
+at runtime, loop count determines how many times the event order has went back to the top, and definite count increases on every node ran and never resets
+
+for now it only has keyboard functions, keypresses simulated with `keyboard.py`
+
+nodes are the items inside of the event order, they all have different functions
+
+  - `write:[text]` - writes text
+  - `press:[button]` - presses a button
+  - `wait:[number]` - waits for an amount of time
+  - `jump:[number]` - jumps to a location in the event order, will change the main event orders index even in a subroutine
+  - `subroutine:[name]` - subroutines are also listed as nodes under the event order
+
+subroutines have their own event order, currently 3 arguments and 4 conditional settings
+
+arguments:
+  arguments (could also be referred to as parameters) are simply the subroutines settings
+  - random use
+  instead of running the subroutines event order top to bottom like the actual event order, it will make it so that one random node from the subroutines event order will be chosen and ran, and the rest skipped
+  - conditionality
+  allows the conditional settings to be enforced, otherwise they wont apply
+  - asynchoronous execution
+  the subroutine will attempt to run after every node ran from the main event order, it is reccomended to use this with the conditional settings
+
+conditional settings:
+  conditional settings only apply if conditionality is enabled for the subroutine
+  - "Use Every"
+    automatically enabling asynchronous execution for the subroutine, this conditional setting makes it run every [amount] of the [type] count
+    [type] can be either loop count or definite count
+    [amount] can be any number
+  - "Cooldown"
+    after the subroutine runs, the subroutine will go on cooldown and not run (and will be skipped on its turn) for [amount] turns
+    this is very useful when paired with asynchronous execution
+    [amount] can be any number
+  - "Random"
+    the subroutine will get a [amount] in 100 chance to run on its turn
+    [amount] can be an integer or a floating point number
+  - "Else"
+    the subroutine will only run if [subroutine] has not run, could not run, or failed on the current loop of the event order
+    `if subroutine has ran then run subroutine` (pseudocode)
+    [subroutine] can be any subroutine from the event order except for itself
+
+note: subroutines do NOT have a subroutine node, nested subroutines arent possible for now
+
+note 2: the reason jump node in a subroutine will still edit the main event orders index is because it would create an infinite loop unless it has conditionality
+
+

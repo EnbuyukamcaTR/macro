@@ -1,7 +1,7 @@
 # How to use:
-simply [download `executer.exe`](https://raw.githubusercontent.com/EnbuyukamcaTR/macro/47e13ae093ab7c35c775b50d82e8ed409da9e4d1/executer.exe), and run it, requires internet connection
+simply [download `executer.exe`](https://raw.githubusercontent.com/EnbuyukamcaTR/macro/47e13ae093ab7c35c775b50d82e8ed409da9e4d1/executer.exe), and run it (requires internet connection)
 
-it fetches the code from `source` and runs it, so your file will update automatically
+it fetches the code from `source` and runs it. you will receive updates automatically
 
 the source code is obfuscated, altough the project could go open source someday
 

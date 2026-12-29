@@ -6,9 +6,11 @@ it fetches the code from `source` and runs it. you will receive updates automati
 the source code is obfuscated, altough the project could go open source someday
 
 # Info
-("[]" are placeholders)
+("[...]" are placeholders)
 
-the event order will run top to bottom, repeating infinitely, with subroutines acting as either alt event orders or conditional nodes
+made with python 3.4.4, currently developed only by me
+
+the tool will run the event order top to bottom, repeating infinitely, with subroutines as alt event orders
 
 at runtime, loop count determines how many times the event order has went back to the top, and definite count increases on every node ran and never resets
 
@@ -19,7 +21,7 @@ nodes are the items inside of the event order, they all have different functions
   - `write:[text]` - writes text
   - `press:[button]` - presses a button
   - `wait:[number]` - waits for an amount of time
-  - `jump:[number]` - jumps to a location in the event order, will change the main event orders index even in a subroutine
+  - `jump:[number]` - jumps to a location in the event order (changes the index)
   - `subroutine:[name]` - subroutines are also listed as nodes under the event order
 
 subroutines have their own event order, currently 3 arguments and 4 conditional settings
@@ -59,6 +61,19 @@ conditional settings:
 
 note: subroutines do NOT have a subroutine node, nested subroutines arent possible for now
 
+(this is more "forced" than just not made yet, as this would only work if everything was stored under one dictionary)
+
 note 2: the reason jump node in a subroutine will still edit the main event orders index is because it would create an infinite loop unless it has conditionality
+
+the tool itself has 2 (technically 3) settings:
+
+- Random waits
+  increases the wait time between nodes by 0-2 seconds (float, random)
+- Random duration increases for wait nodes
+  increases the duration of wait nodes by 0-2 seconds (float, random)
+
+the other one is in the event order editor
+- Expand subroutines
+  nodes inside subroutines will be visible directly from the main branch, without the need of going into the subroutine editor
 
 

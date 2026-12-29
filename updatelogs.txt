@@ -1,5 +1,9 @@
 --- Update Logs ---
-oldest to newest
+newest to oldest
+
+- 1.1
+fixed bugs (fixed linux compatibility, added json file validations for imports, and some others)
+added a new setting
 
 - 1.0
 first release

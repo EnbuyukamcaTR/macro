@@ -8,7 +8,7 @@ the source code is obfuscated, altough the project could go open source someday
 # Info
 ("[...]" are placeholders)
 
-made with python 3.4.4, currently developed only by me
+made with python 3.4.4, currently developed only by [me](https://github.com/EnbuyukamcaTR)
 
 the tool will run the event order top to bottom, repeating infinitely, with subroutines as alt event orders
 

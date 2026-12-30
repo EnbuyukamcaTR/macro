@@ -1,7 +1,7 @@
 # How to use:
 simply [download `executer.exe`](https://raw.githubusercontent.com/EnbuyukamcaTR/macro/47e13ae093ab7c35c775b50d82e8ed409da9e4d1/executer.exe), and run it (requires internet connection)
 
-it fetches the code from `source` and runs it. you will receive updates automatically
+it fetches the code from `source` and runs it. you wont need to redownload the tool and you'll receive updates automatically
 
 the source code is obfuscated, altough the project could go open source someday
 
@@ -14,14 +14,18 @@ the tool will run the event order top to bottom, repeating infinitely, with subr
 
 at runtime, loop count determines how many times the event order has went back to the top, and definite count increases on every node ran and never resets
 
-for now it only has keyboard functions, keypresses simulated with `keyboard.py`
-
 nodes are the items inside of the event order, they all have different functions
+
+nodes related to the mouse will be added on either v1.2 or v1.3
 
   - `write:[text]` - writes text
   - `press:[button]` - presses a button
   - `wait:[number]` - waits for an amount of time
   - `jump:[number]` - jumps to a location in the event order (changes the index)
+  - `move:[direction],[amount]` - moves the mouse towards a direction (WILL BE ADDED SOON)
+  - `moveto:[x],[y]` - sets the mouses position (WILL BE ADDED SOON)
+  - `click:[left/right/middle]` - clicks with the mouse (WILL BE ADDED SOON)
+  - `scroll:[up/down]` - scrolls up or down (WILL BE ADDED SOON)
   - `subroutine:[name]` - subroutines are also listed as nodes under the event order
 
 subroutines have their own event order, currently 3 arguments and 4 conditional settings
@@ -65,15 +69,22 @@ note: subroutines do NOT have a subroutine node, nested subroutines arent possib
 
 note 2: the reason jump node in a subroutine will still edit the main event orders index is because it would create an infinite loop unless it has conditionality
 
-the tool itself has 2 (technically 3) settings:
+the tool itself has 3 settings (and one extra):
 
 - Random waits
+
   increases the wait time between nodes by 0-2 seconds (float, random)
 - Random duration increases for wait nodes
+
   increases the duration of wait nodes by 0-2 seconds (float, random)
+- Traceback on errors
+
+  gives Python's `traceback` on errors
+  "`Traceback: (most recent calls last)`"
 
 the other one is in the event order editor
 - Expand subroutines
+
   nodes inside subroutines will be visible directly from the main branch, without the need of going into the subroutine editor
 
 

@@ -6,6 +6,8 @@ it fetches the code from `source` and runs it. you wont need to redownload the t
 the source code is obfuscated, altough the project could go open source someday
 
 # Info
+this place is getting deleted soon! the stuff here will be in [the wiki](https://github.com/EnbuyukamcaTR/macro/wiki) instead
+
 ("[...]" are placeholders)
 
 made with python 3.4.4, currently developed only by [me](https://github.com/EnbuyukamcaTR)
